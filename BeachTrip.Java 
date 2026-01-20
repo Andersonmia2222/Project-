@@ -1,0 +1,23 @@
+public class BeachTrip{
+private static int processFee = 50;
+private String travelerName;
+private String destination;
+private int durationInDays;
+private boolean isOutdoorsy;
+private double totalCost;
+
+public BeachTrip(){
+    this.travelerName = "DefaultClient";
+    this.destination = "Ocean Reef Club";
+    this.durationInDays = 6;
+    this.isOutdoorsy = true;
+    this.totalCost = processFee * durationInDays;
+}
+public BeachTrip( String name, String destination, int duration, boolean Outdoorsy){
+    this.travelerName = name;
+    this.totalCost = processFee * this.durationInDays;
+    // constructioes 
+}
+
+
+}
