@@ -15,8 +15,22 @@ public BeachTrip(){
 }
 public BeachTrip( String name, String destination, int duration, boolean Outdoorsy){
     this.travelerName = name;
+    this.destination = des; 
+    this.durationInDays = dur; 
+    this.isOutdoorsy = o;
+    this.totalCost = pro;
     this.totalCost = processFee * this.durationInDays;
     // constructioes 
+}
+
+    public void setDurationInDays(int newDuration{
+this.durationInDays = newDuration; 
+    }
+
+
+public void setTotalCost(){
+
+this.totalCost = processFee * this.durationInDays;
 }
 
 
