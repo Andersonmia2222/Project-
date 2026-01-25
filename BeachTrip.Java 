@@ -4,6 +4,7 @@ private String travelerName;
 private String destination;
 private int durationInDays;
 private boolean isOutdoorsy;
+private double hotelRating;
 private double totalCost;
 
 public BeachTrip(){
@@ -11,27 +12,79 @@ public BeachTrip(){
     this.destination = "Ocean Reef Club";
     this.durationInDays = 6;
     this.isOutdoorsy = true;
-    this.totalCost = processFee * durationInDays;
+    this.hotelRating = 4.5;
+    this.totalCost = processingFeePerDay * durationInDays;
 }
-public BeachTrip( String name, String destination, int duration, boolean Outdoorsy){
-    this.travelerName = name;
-    this.destination = des; 
-    this.durationInDays = dur; 
-    this.isOutdoorsy = o;
-    this.totalCost = pro;
-    this.totalCost = processFee * this.durationInDays;
-    // constructioes 
+public BeachTrip(String travelerName, String destination, int durationInDays, boolean isOutdoorsy){
+    this.travelerName = travelerNamename;
+    this.destination = destination; 
+    this.durationInDays = durationInDays; 
+    this.isOutdoorsy = isOutdoorsy;
+    this.totalCost = processingFeePerDay * this.durationInDays;
+
+}
+ public void setTravelerName ( String travelerName){
+    this.travelerName = travelerName;
+
+ }
+ public void setDestination(String destination) {
+    this.destination = destination;
+ }
+
+public void setDurationInDays(int DurationInDays){
+    this.durationInDays = durationInDays;
 }
 
-    public void setDurationInDays(int newDuration{
-this.durationInDays = newDuration; 
-    }
-
-
-public void setTotalCost(){
-
-this.totalCost = processFee * this.durationInDays;
+public void setIsOutdoorsy(boolean isOutdoorsy){
+    this.isOutdoorsy = isOutdoorsy;
 }
+
+public void setHotelRating(double hotelRating) {
+    this.hotelRating = hotelRating;
+}
+
+public void setTotalCost( int durationInDays){
+    this.totalCost = durationInDays * processingFeePerDay;
+}
+public String getTravelerName() {
+    return travelerName;
+}
+
+public String getDesination() {
+    return destination;
+}
+public int getDurationInDays() {
+    return durationInDays;
+}
+public boolean getIsOutdoorsy(){
+    return isOutdoorsy;
+}
+public double getHotelRating() {
+    return hotelRating;
+}
+
+public double getTotalCost(){
+    return totalCost;
+}
+public String toString(){
+
+  String itinerary = "-----------------------------------------\n" +
+                     "       ✨⛺️ GLAMPING ITINERARY ⛺️✨        \n" +
+                     "-----------------------------------------\n" +
+                     "TRAVELER NAME:    " + travelerName + "\n" +
+                     "DESTINATION:   " + destination + "\n" +
+                     " DURATION: " + durationInDays + " Nights\n" +
+                     "OUTDOORSY?: " + isOutdoorsy + " \n" +
+                     "HOTEL RATING: "hotelRating + " / 5.0 ⭐️\n" +
+                     "-----------------------------------------\n" +
+                     "TOTAL COST:  $" + totalPackageCost + ".00\n" +
+                     "-----------------------------------------\n" +
+                     "  Thank you for booking with Wanderlust! \n";
+
+
+
+
+
 
 
 }
