@@ -3,42 +3,45 @@ import java.util.Scanner;
 public class Main {
 public static void main(String[] args){
 Scanner input = new Scanner(System.in); 
-boolean bookTrip = ;
+boolean bookTrip = true;
+
 
 while (booktrip){
-beachTrip trip = bookTrip(input);
-System.out.println(trip);
-System.out.print("Would you like to log another trip?(Y/N): ");
-String response = input.next();
- if (response.equalsIgnoreCase("Y")) {
-  bookTrip = true;
- } else {
-bookTrip = false;
-}
-}
+BeachTrip currentTrip = bookTrip(input);
+System.out.println(currentTrip);
+System.out.println("Do you  want to book another trip?(y/n)");
+String. response = input.nextLine();
+if ( response.equals("n") ) {
+    continueBooking = false;
 } 
+} 
+}
 
-public static BeachTrip bookTrip(Scanner input) {
+public static BeachTrip bookTrip(Scanner scan) {
+    // 1. create a blank travel object 
 
-BeachTrip trip = new BeachTrip();
 
-System.out.print("Enter traveler name: ");
-trip.setTravelerName(input.next());
+BeachTrip newTrip = new BeachTrip();
 
-System.out.print("Enter destination: ");
-trip.setDestination(input.next());
+System.out.println("What is your name?");
+String clientName = scan.nextLine();
 
-System.out.print("Enter duration in days: ");
-int days = input.nextInt();
-trip.setDurationInDays(days);
-trip.setTotalCost(days);
+System.out.println("Where do you want to go?");
+String clientDesination = scan.nextLine(); 
+System.out.println("How many days?");
+int clientDuration = scan.nextInt();
+System.out.println("Are you outdoorsy? Type True or false");
+boolean clientOutdoorsy = scan.nextBoolean();
 
-System.out.print("Is this an outdoorsy trip? (true/false): ");
- trip.setIsOutdoorsy(input.nextBoolean());
+// 3. call mutator methods(setters) to update object 
+newtrip.setTravelerName(clientName); 
+newTrip.setDestination(clientDesination);
+newTrip.setDurationInDays(clientDuration);
+newTrip.setIsOutdoorsy(clientOutdoorsy);
+newTrip.setTotalCost();
 
-System.out.print("Enter hotel rating: ");
-trip.setHotelRating(input.nextDouble());
 
-return trip;
+//4. return completed travel object
+return newTrip;
     }
 }
