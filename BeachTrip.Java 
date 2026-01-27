@@ -1,5 +1,6 @@
 public class BeachTrip{
-private static int processFee = 50;
+
+private static int processingFeePerDay = 50;
 private String travelerName;
 private String destination;
 private int durationInDays;
@@ -16,60 +17,69 @@ public BeachTrip(){
     this.totalCost = processingFeePerDay * durationInDays;
 }
 public BeachTrip(String travelerName, String destination, int durationInDays, boolean isOutdoorsy){
-    this.travelerName = travelerNamename;
+    this.travelerName = travelerName;
     this.destination = destination; 
     this.durationInDays = durationInDays; 
     this.isOutdoorsy = isOutdoorsy;
     this.totalCost = processingFeePerDay * this.durationInDays;
+   
+    public void setTravelerName(String travelerName) {
+        this.travelerName = travelerName;
+    }
 
-}
- public void setTravelerName ( String travelerName){
-    this.travelerName = travelerName;
+    public void setTravelerName(String travelerName) {
+        this.travelerName = travelerName;
+    }
 
- }
- public void setDestination(String destination) {
-    this.destination = destination;
- }
+    public void setDestination(String destination) {
+        this.destination = destination;
+    }
 
-public void setDurationInDays(int DurationInDays){
-    this.durationInDays = durationInDays;
-}
+    public void setDurationInDays(boolean durationInDays) {
+        this.durationInDays = durationInDays;
+    }
 
-public void setIsOutdoorsy(boolean isOutdoorsy){
-    this.isOutdoorsy = isOutdoorsy;
-}
+    public void setIsOutdoorsy(boolean setIsOutdoorsy) {
+        this.isOutdoorsy = isOutdoorsy;
+    }
 
-public void setHotelRating(double hotelRating) {
-    this.hotelRating = hotelRating;
-}
+    public void setHotelRating(double hotelRating) {
+        this.hotelRating = hotelRating;
+    }
 
-public void setTotalCost( int durationInDays){
-    this.totalCost = durationInDays * processingFeePerDay;
-}
-public String getTravelerName() {
-    return travelerName;
-}
+     public void setTotalCost( int durationInDays) {
+        this.totalCost = durationInDays * processingFeePerDay;
+    }
 
-public String getDesination() {
-    return destination;
-}
-public int getDurationInDays() {
-    return durationInDays;
-}
-public boolean getIsOutdoorsy(){
-    return isOutdoorsy;
-}
-public double getHotelRating() {
-    return hotelRating;
-}
 
-public double getTotalCost(){
-    return totalCost;
-}
+    public String getTravelerName() {
+        return travelerName;
+    }
+
+    public String getDestination() {
+        return destination;
+    }
+
+    public int getDurationInDays() {
+        return durationInDays;
+    }
+
+    public boolean getIsOutdoorsy() {
+        return isOutdoorsy;
+    }
+
+    public double getHotelRating() {
+        return hotelRating;
+    }
+
+    public double getTotalCost() {
+        return totalCost;
+    }
+
 public String toString(){
 
   String itinerary = "-----------------------------------------\n" +
-                     "       ✨⛺️ GLAMPING ITINERARY ⛺️✨        \n" +
+                     "        BeachTrip ITINERARY         \n" +
                      "-----------------------------------------\n" +
                      "TRAVELER NAME:    " + travelerName + "\n" +
                      "DESTINATION:   " + destination + "\n" +
@@ -84,7 +94,7 @@ public String toString(){
 
 
 
-
+}
 
 
 }
